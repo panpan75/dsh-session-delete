@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Delete session",
+    "description": "Adds a Delete session action to the Web session menu that permanently removes the session, its subagent descendants, and stored history.",
+    "detail": "docs/DETAIL.md"
+  }
+}
