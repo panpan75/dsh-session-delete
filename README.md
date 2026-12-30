@@ -20,7 +20,7 @@ DSH 0.4.0-rc.2 的 Workspace 核心已经实现了 `workspaceRegistry.deleteSess
 从 GitHub 安装（在装有 DSH 的环境中执行）：
 
 ```sh
-dsh plugin --profile web add github:OWNER/dsh-session-delete
+dsh plugin --profile web add github:panpan75/dsh-session-delete
 ```
 
 也可以在插件管理器的“添加插件”中选择本仓库的本地目录。安装后在插件列表确认 `session-delete` 行处于启用状态；若页面未显示新菜单，刷新一次 Web 页面。
